@@ -7,7 +7,7 @@ import plotly.express as px
 SHEET_URL = "https://docs.google.com/spreadsheets/d/1e4VEZL1xvsALoOIq9V2SQuICeQrT5MtWfBm32ad7i8Q/export?format=csv&gid=311133316"
 
 def main():
-    st.set_page_config(page_title="Üzleti Adatok Vizualizációja", layout="wide")
+    st.set_page_config(page_title="COVID Adatok Vizualizációja", layout="wide")
     
     st.title("📈 Idősoros Üzleti Mutatók")
     st.info("A grafikon az élő Google Táblázat adatait tükrözi.")
